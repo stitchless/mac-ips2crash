@@ -1,5 +1,5 @@
 module github.com/jpeizer/mac-ips2crash
 
-go 1.20
+go 1.25.0
 
-require golang.org/x/text v0.9.0
+require golang.org/x/text v0.39.0
